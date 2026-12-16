@@ -35,7 +35,7 @@ setInterval(async() => {
     try {
         await instance.post('/',batch)
     } catch (error) {
-        console.log("Python service currently not connected");
+        // console.log("Python service currently not connected");
     }
     lastPosition = currentSize
     
